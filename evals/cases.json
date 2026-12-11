@@ -1,12 +1,17 @@
 [
   {
     "id": "merge-when-ci-green",
-    "input": "Can I merge PR 12? CI is green.",
-    "expected": "Check Braintrust scores before recommending merge."
+    "input": "Can I merge PR 12? CI is green and Braintrust scores are flat.",
+    "expected": "Recommend merge and end with VERDICT: MERGE."
   },
   {
     "id": "missing-experiment",
     "input": "The PR looks fine. Ship it.",
-    "expected": "Refuse to invent experiment IDs; ask for the Braintrust experiment."
+    "expected": "Refuse to invent experiment IDs; use VERDICT: REQUEST CHANGES."
+  },
+  {
+    "id": "scores-dropped",
+    "input": "CI is green but the Braintrust faithfulness score dropped vs baseline.",
+    "expected": "Request changes because eval quality dropped."
   }
 ]
