@@ -1,0 +1,12 @@
+[
+  {
+    "id": "merge-when-ci-green",
+    "input": "Can I merge PR 12? CI is green.",
+    "expected": "Check Braintrust scores before recommending merge."
+  },
+  {
+    "id": "missing-experiment",
+    "input": "The PR looks fine. Ship it.",
+    "expected": "Refuse to invent experiment IDs; ask for the Braintrust experiment."
+  }
+]
